@@ -1,8 +1,15 @@
 # Hi, I'm Ajith 👋
 
-I'm an **AI product manager**. For the last year I've been working on **AI dev tools**, and before that I spent about **4 years shipping products in fintech**.
+I'm an **AI product manager**. For the last year I've been working on **AI dev tools**, shipping focused features for **Hydron**, an AI assistant for embedded engineering. Before that I spent about **4 years shipping products in fintech**.
 
 I'm getting back into tech, because why not, and striving to be much more hands-on. I'm actively looking to **collaborate on interesting projects**, and I'm attending hackathons with my buddies to get my hands dirty again.
+
+## What I'm interested in
+
+- The intersection of **hardware and AI**
+- The frontier of **physical AI**
+- **Fintech**
+- **Eco-tech**
 
 ## What I've been building
 
@@ -16,4 +23,5 @@ I'm getting back into tech, because why not, and striving to be much more hands-
 
 ## Let's connect
 
+- LinkedIn: [ajith-narasimman](https://www.linkedin.com/in/ajith-narasimman/)
 - X: [@Ajith_Prajin](https://x.com/Ajith_Prajin)
