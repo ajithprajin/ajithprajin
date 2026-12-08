@@ -6,14 +6,16 @@ I'm getting back into tech, because why not, and striving to be much more hands-
 
 ## What I'm interested in
 
-- The intersection of **hardware and AI**
-- The frontier of **physical AI**
+- Where **hardware meets AI**, and the frontier of **physical AI**
 - **Fintech**
 - **Eco-tech**
 
 ## What I've been building
 
 - **[Steel Cut Oats Panic!](https://github.com/ajithprajin/speedgaming-lossfunk)** is a chaotic shopping-cart racing game for the browser, with online multiplayer. I built it in **45 minutes** at a speedgaming hackathon hosted by [Lossfunk](https://lossfunk.com), which tests how good AI agents are at building games. [Play it here](https://ajithprajin.github.io/speedgaming-lossfunk/).
+- **PilotDesk** is a self-serve ROI and pilot planner for AI dev tools, helping teams decide whether a pilot is worth running and plan it properly. I'm building it now, and the live link arrives in **January 2027**.
+- **[Trip Outfit Planner](https://github.com/ajithprajin/trip-outfit-planner)** is a product case study: packing two people for 14 winter days across three countries, with no laundry and a cabin bag for the Arctic leg. A rules engine checks colour balance on every outfit, a live packing sheet gives each item a verdict (core, keep, consider, cut), and AI-generated previews show each outfit before packing. Across 102 garments it produced 56 day-by-day outfits.
+  - **Roadmap:** make it much easier to use. Today it's a spreadsheet plus a command-line image generator that works for two people. Next is a simple app for uploading photos, picking an itinerary and getting outfits and a packing list, along with weather-aware re-planning and a variety score.
 
 ## How I work
 
